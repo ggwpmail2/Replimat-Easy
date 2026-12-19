@@ -1,0 +1,331 @@
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Replimat</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ResearchProjectDef[defName="MolecularNutrientResequencing"]/prerequisites/li[text()="AdvancedFabrication"]</xpath>
+          <value>
+            <li>MicroelectronicsBasics</li>
+          </value>
+        </li>
+
+        <!-- Удалить MultiAnalyzer -->
+        <li Class="PatchOperationRemove">
+          <xpath>
+            Defs/ResearchProjectDef[defName="MolecularNutrientResequencing"]/requiredResearchFacilities</xpath>
+        </li>
+
+        <!-- Изменения для каждого строения -->
+
+        <!-- ReplimatTerminal -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatTerminal"]/statBases/MarketValue</xpath>
+          <value>
+            <MarketValue>500</MarketValue>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatTerminal"]/comps/li[descendant::basePowerConsumption]</xpath>
+          <value>
+            <li Class="CompProperties_Power">
+              <compClass>CompPowerTrader</compClass>
+              <shortCircuitInRain>true</shortCircuitInRain>
+              <basePowerConsumption>50</basePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatTerminal"]/comps/li[descendant::activeModePowerConsumption]</xpath>
+          <value>
+            <li Class="Replimat.CompProperties_StateDependentPowerUse">
+              <activeModePowerConsumption>300</activeModePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatTerminal"]/costList</xpath>
+          <value>
+            <costList>
+              <Steel>50</Steel>
+              <ComponentSpacer>2</ComponentSpacer>
+              <Plasteel>15</Plasteel>
+            </costList>
+          </value>
+        </li>
+
+        <!-- ReplimatAnimalFeeder -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatAnimalFeeder"]/statBases/MarketValue</xpath>
+          <value>
+            <MarketValue>500</MarketValue>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatAnimalFeeder"]/comps/li[descendant::basePowerConsumption]</xpath>
+          <value>
+            <li Class="CompProperties_Power">
+              <compClass>CompPowerTrader</compClass>
+              <shortCircuitInRain>true</shortCircuitInRain>
+              <basePowerConsumption>50</basePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatAnimalFeeder"]/comps/li[descendant::activeModePowerConsumption]</xpath>
+          <value>
+            <li Class="Replimat.CompProperties_StateDependentPowerUse">
+              <activeModePowerConsumption>250</activeModePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatAnimalFeeder"]/costList</xpath>
+          <value>
+            <costList>
+              <Steel>50</Steel>
+              <ComponentSpacer>1</ComponentSpacer>
+              <Plasteel>15</Plasteel>
+            </costList>
+          </value>
+        </li>
+
+        <!-- Replimat FeedTank -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatFeedTank"]/statBases/MarketValue</xpath>
+          <value>
+            <MarketValue>500</MarketValue>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatFeedTank"]/comps/li[descendant::basePowerConsumption]</xpath>
+          <value>
+            <li Class="CompProperties_Power">
+              <compClass>CompPowerTrader</compClass>
+              <shortCircuitInRain>true</shortCircuitInRain>
+              <basePowerConsumption>50</basePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatFeedTank"]/costList</xpath>
+          <value>
+            <costList>
+              <Steel>8</Steel>
+              <ComponentIndustrial>2</ComponentIndustrial>
+              <ComponentSpacer>1</ComponentSpacer>
+              <Plasteel>25</Plasteel>
+            </costList>
+          </value>
+        </li>
+
+        <!-- Replimat FeedTankLarge -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatFeedTankLarge"]/statBases/MarketValue</xpath>
+          <value>
+            <MarketValue>750</MarketValue>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatFeedTankLarge"]/comps/li[descendant::basePowerConsumption]</xpath>
+          <value>
+            <li Class="CompProperties_Power">
+              <compClass>CompPowerTrader</compClass>
+              <shortCircuitInRain>true</shortCircuitInRain>
+              <basePowerConsumption>150</basePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatFeedTankLarge"]/costList</xpath>
+          <value>
+            <costList>
+              <Steel>100</Steel>
+              <ComponentIndustrial>1</ComponentIndustrial>
+              <ComponentSpacer>1</ComponentSpacer>
+              <Plasteel>30</Plasteel>
+            </costList>
+          </value>
+        </li>
+
+        <!-- Replimat Hopper -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatHopper"]/statBases/MarketValue</xpath>
+          <value>
+            <MarketValue>400</MarketValue>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatHopper"]/comps/li[descendant::basePowerConsumption]</xpath>
+          <value>
+            <li Class="CompProperties_Power">
+              <compClass>CompPowerTrader</compClass>
+              <shortCircuitInRain>true</shortCircuitInRain>
+              <basePowerConsumption>50</basePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatHopper"]/comps/li[descendant::activeModePowerConsumption]</xpath>
+          <value>
+            <li Class="Replimat.CompProperties_StateDependentPowerUse">
+              <activeModePowerConsumption>200</activeModePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatHopper"]/costList</xpath>
+          <value>
+            <costList>
+              <Steel>200</Steel>
+              <ComponentIndustrial>5</ComponentIndustrial>
+              <ComponentSpacer>1</ComponentSpacer>
+              <Plasteel>30</Plasteel>
+            </costList>
+          </value>
+        </li>
+
+        <!-- Replimat CorpseRecycler -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatCorpseRecycler"]/statBases/MarketValue</xpath>
+          <value>
+            <MarketValue>600</MarketValue>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatCorpseRecycler"]/comps/li[descendant::basePowerConsumption]</xpath>
+          <value>
+            <li Class="CompProperties_Power">
+              <compClass>CompPowerTrader</compClass>
+              <shortCircuitInRain>true</shortCircuitInRain>
+              <basePowerConsumption>50</basePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatCorpseRecycler"]/comps/li[descendant::activeModePowerConsumption]</xpath>
+          <value>
+            <li Class="Replimat.CompProperties_StateDependentPowerUse">
+              <activeModePowerConsumption>350</activeModePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatCorpseRecycler"]/costList</xpath>
+          <value>
+            <costList>
+              <Steel>200</Steel>
+              <ComponentIndustrial>5</ComponentIndustrial>
+              <ComponentSpacer>1</ComponentSpacer>
+              <Plasteel>25</Plasteel>
+            </costList>
+          </value>
+        </li>
+
+        <!-- Replimat Computer -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatComputer"]/statBases/MarketValue</xpath>
+          <value>
+            <MarketValue>750</MarketValue>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatComputer"]/comps/li[descendant::basePowerConsumption]</xpath>
+          <value>
+            <li Class="CompProperties_Power">
+              <compClass>CompPowerTrader</compClass>
+              <shortCircuitInRain>true</shortCircuitInRain>
+              <basePowerConsumption>150</basePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatComputer"]/costList</xpath>
+          <value>
+            <costList>
+              <Steel>200</Steel>
+              <ComponentSpacer>2</ComponentSpacer>
+              <ComponentIndustrial>10</ComponentIndustrial>
+              <Plasteel>60</Plasteel>
+              <IsolinearModule>1</IsolinearModule>
+            </costList>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Dubs Bad Hygiene</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+
+      <operations>
+        <!-- Replimat Sewage Recycler -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatSewageRecycler"]/statBases/MarketValue</xpath>
+          <value>
+            <MarketValue>500</MarketValue>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatSewageRecycler"]/statBases/MarketValueIgnoreHp</xpath>
+          <value>
+            <MarketValueIgnoreHp>500</MarketValueIgnoreHp>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatSewageRecycler"]/comps/li[descendant::basePowerConsumption]</xpath>
+          <value>
+            <li Class="CompProperties_Power">
+              <compClass>CompPowerTrader</compClass>
+              <shortCircuitInRain>true</shortCircuitInRain>
+              <basePowerConsumption>100</basePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>
+            Defs/ThingDef[defName="ReplimatSewageRecycler"]/comps/li[descendant::activeModePowerConsumption]</xpath>
+          <value>
+            <li Class="Replimat.CompProperties_StateDependentPowerUse">
+              <activeModePowerConsumption>400</activeModePowerConsumption>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ReplimatSewageRecycler"]/costList</xpath>
+          <value>
+            <costList>
+              <Steel>250</Steel>
+              <ComponentIndustrial>5</ComponentIndustrial>
+              <ComponentSpacer>2</ComponentSpacer>
+              <Plasteel>30</Plasteel>
+            </costList>
+          </value>
+        </li>
+
+
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

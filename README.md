@@ -1,0 +1,1 @@
+Изменить параметры на свои нужные можно в файле ReplimatEasy/Patches/ReplimatPatch.xml

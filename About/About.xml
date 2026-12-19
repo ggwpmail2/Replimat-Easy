@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+	<name>Replimat Easy</name>
+	<author>Maetak</author>
+	<packageId>maetak.ReplimatEasy</packageId>
+	<modVersion>1.0.0</modVersion>
+	<description>
+	RU
+	Мод для облегчения изучения и постройки Replimat.
+	
+	Теперь исследуется раньше, строится дешевле, потребляет меньше энергии. Исследование доступно после "Основ микроэлектроники и Питательной пасты"
+	Делал для себя, для упрощения прогресса связанного с питанием пешек. Сильно упрощает процесс игры.
+	
+
+	ENG
+	A mod to facilitate the study and construction of the Replicat.
+	
+	Now it is being researched earlier, it is being built cheaper, and consumes less energy. The research is available after I did the "Microelectronics and Nutritional Paste" research.
+	Made for myself, to simplify the progress related to the nutrition of pawns. Greatly simplifies the game process.
+	</description>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>sumghai.Replimat</packageId>
+			<displayName>Replimat</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/1715402900</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>sumghai.Replimat</li>
+	</loadAfter>
+</ModMetaData> 
